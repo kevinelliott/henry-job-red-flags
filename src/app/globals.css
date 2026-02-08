@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #141414;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --accent: #ef4444;
+  --accent-green: #22c55e;
+  --accent-yellow: #eab308;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+.flag-meter {
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes pulse-red {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  50% { box-shadow: 0 0 20px 10px rgba(239, 68, 68, 0.2); }
+}
+
+.danger-pulse {
+  animation: pulse-red 2s infinite;
+}
+
+@keyframes wave-flag {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+.wave-flag {
+  animation: wave-flag 0.5s ease-in-out infinite;
+}
